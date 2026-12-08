@@ -138,7 +138,9 @@ The Excel workbook includes a summary dashboard, exploratory trend charts, and p
 
 ```text
 beyond-the-pandemic-economic-resilience/
-│
+
+├── Dashboard_Screenshots
+│ 
 ├── 01_Python_Analysis.ipynb
 │
 ├── 02_Excel_Analysis.xlsx
@@ -150,8 +152,6 @@ beyond-the-pandemic-economic-resilience/
 ├── 05_Case_Study.docx
 │
 ├── 06_Data_Documentation.docx
-│
-├── Dashboard_Screenshots   
 │
 └── README.md
 ```
