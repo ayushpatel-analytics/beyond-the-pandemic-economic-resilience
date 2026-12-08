@@ -139,32 +139,22 @@ The Excel workbook includes a summary dashboard, exploratory trend charts, and p
 ```text
 beyond-the-pandemic-economic-resilience/
 │
-├── 01_Python_Analysis/
-│   └── economic_resilience_analysis.ipynb
+├── 01_Python_Analysis.ipynb
 │
-├── 02_Excel_Analysis/
-│   └── Beyond_the_Pandemic_Economic_Resilience_Analytics.xlsx
+├── 02_Excel_Analysis.xlsx
 │
-├── 03_PowerBI_Dashboard/
-│   └── Project_3_Economic_Resilience_Analytics.pbix
+├── 03_PowerBI_Dashboard.pbix
 │
-├── 04_Presentation/
-│   └── Economic_Resilience_Presentation.pptx
+├── 04_Presentation.pptx
 │
-├── 05_Case_Study/
-│   └── Key_Business_Findings.docx
+├── 05_Case_Study.docx
 │
-├── 06_Data_Documentation/
-│   └── Data_Source_Documentation.docx
+├── 06_Data_Documentation.docx
 │
-├── 07_Dashboard_Screenshots/
-│   ├── powerbi_dashboard.png
-│   └── excel_dashboard.png
+├── Dashboard_Screenshots   
 │
 └── README.md
 ```
-
-*The structure and filenames above are suggested repository names. Update them to match the final files you upload.*
 
 ## Tools and Technologies
 
