@@ -117,7 +117,9 @@ The analysis is descriptive. Correlation is not interpreted as causation, and no
 
 ### Power BI Dashboard
 
-![Power BI Dashboard](07_Dashboard_Screenshots/powerbi_dashboard.png)
+![Power BI Dashboard](07_Dashboard_Screenshots/Executive_Overview.png)
+![Power BI Dashboard](07_Dashboard_Screenshots/Economic_Resilience.png)
+![Power BI Dashboard](07_Dashboard_Screenshots/Business_Environment.png)
 
 The Power BI report includes interactive country and year filters and three analytical pages:
 
@@ -127,7 +129,7 @@ The Power BI report includes interactive country and year filters and three anal
 
 ### Excel Dashboard
 
-![Excel Dashboard](07_Dashboard_Screenshots/excel_dashboard.png)
+![Excel Dashboard](02_Excel_Analysis.xlsx)
 
 The Excel workbook includes a summary dashboard, exploratory trend charts, and pivot-table analysis.
 
