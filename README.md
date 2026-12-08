@@ -117,9 +117,9 @@ The analysis is descriptive. Correlation is not interpreted as causation, and no
 
 ### Power BI Dashboard
 
-![Power BI Dashboard](07_Dashboard_Screenshots/Executive_Overview.png)
-![Power BI Dashboard](07_Dashboard_Screenshots/Economic_Resilience.png)
-![Power BI Dashboard](07_Dashboard_Screenshots/Business_Environment.png)
+![Power BI Dashboard Executive Overview ](Dashboard_Screenshots/Executive_Overview.png)
+![Power BI Dashboard Economic Resilience](Dashboard_Screenshots/Economic_Resilience.png)
+![Power BI Dashboard Business Environment](Dashboard_Screenshots/Business_Environment.png)
 
 The Power BI report includes interactive country and year filters and three analytical pages:
 
